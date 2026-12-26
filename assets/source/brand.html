@@ -1,0 +1,74 @@
+<!doctype html>
+<!-- Source for the README images. Open brand.html#banner, #round, #btn-play, #btn-discord,
+     #btn-alerts or #btn-community and capture at 2x with a transparent background. -->
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Poppins,sans-serif;color:#fff;background:transparent;-webkit-font-smoothing:antialiased}
+.a{display:none;position:absolute;left:0;top:0;overflow:hidden}
+.a:target{display:block}
+.panel{border-radius:24px;background:radial-gradient(circle at 78% 45%,#12307c 0,#0a1a55 32%,#050c35 68%)}
+.panel:after{content:"";position:absolute;inset:0;border-radius:24px;border:1.5px solid rgba(126,224,255,.2)}
+.hi{color:#02ed8e}.lo{color:#ff5c50}.x{color:#a9b5f0}
+#banner{width:1280px;height:520px}
+#banner svg.chart{position:absolute;inset:0}
+.brand{position:absolute;left:72px;top:64px;display:flex;align-items:center;gap:16px;font-weight:800;font-size:44px;line-height:1}
+#banner h1{position:absolute;left:72px;top:168px;font-size:76px;line-height:1.08;font-weight:700;letter-spacing:-2px}
+#banner p{position:absolute;left:72px;top:366px;font-size:27px;line-height:1.4;color:#c3cdf7}
+#banner small{position:absolute;left:72px;top:432px;font-size:24px;font-weight:600;color:#7ee0ff}
+#round{width:1280px;height:400px}
+#round .t{position:absolute;font-weight:600;font-size:27px;line-height:1.2}
+#round .s{position:absolute;font-size:22px;line-height:1.4;color:#c3cdf7}
+.btn{height:56px;border-radius:14px;align-items:center;justify-content:center;gap:11px;font-weight:600;font-size:18px;white-space:nowrap;
+ background:#0a1a55;border:1.5px solid rgba(126,224,255,.35)}
+.btn:target{display:flex}
+.btn svg{width:22px;height:22px;flex:none}
+#btn-play{width:190px;background:linear-gradient(180deg,#2f86ff,#0052d6);border-color:#7ee0ff}
+#btn-discord{width:170px}#btn-alerts{width:220px}#btn-community{width:210px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1ecdf8"/><stop offset="1" stop-color="#0064fb"/></linearGradient>
+<symbol id="mark" viewBox="0 0 64 64"><path d="M32 3 57.5 17.5v29L32 61 6.5 46.5v-29Z" fill="url(#g)"/><path d="M32 13 48.5 22.5v19L32 51 15.5 41.5v-19Z" fill="#050c35"/><path d="M32 19.5 40.5 30h-17Z" fill="#02ed8e"/><path d="M32 44.5 23.5 34h17Z" fill="#ff5c50"/></symbol>
+<symbol id="tg" viewBox="0 0 24 24"><path fill="#7ee0ff" d="M22.5 3.2 1.9 11.1c-.9.4-.9 1.2 0 1.5l5.2 1.6 2 6.2c.2.7.9.8 1.4.3l2.9-2.7 5.3 3.9c.7.4 1.4.1 1.6-.8l3.3-16.6c.3-1.1-.4-1.6-1.1-1.3ZM8.6 13.8l10.3-6.5-8 7.7-.4 3.4Z"/></symbol>
+</defs></svg>
+
+<div class="a panel" id="banner">
+ <svg class="chart" viewBox="0 0 1280 520" fill="none">
+  <defs>
+   <linearGradient id="up" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#02ed8e" stop-opacity=".26"/><stop offset="1" stop-color="#02ed8e" stop-opacity="0"/></linearGradient>
+   <linearGradient id="dn" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="#ff5c50" stop-opacity=".26"/><stop offset="1" stop-color="#ff5c50" stop-opacity="0"/></linearGradient>
+   <linearGradient id="ln" x1="700" x2="1130" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7ee0ff" stop-opacity="0"/><stop offset=".3" stop-color="#7ee0ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  </defs>
+  <rect x="960" y="72" width="248" height="188" rx="16" fill="url(#up)"/>
+  <rect x="960" y="260" width="248" height="188" rx="16" fill="url(#dn)"/>
+  <path d="M700 260H1208" stroke="#7ee0ff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round"/>
+  <path d="M960 72V448" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M700 330 728 312 748 326 776 284 800 300 826 262 850 292 878 246 902 274 930 240 960 260 984 288 1008 270 1034 226 1056 240 1082 188 1102 202 1128 160" stroke="url(#ln)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="960" cy="260" r="7" fill="#050c35" stroke="#fff" stroke-width="3"/>
+  <circle cx="1128" cy="160" r="20" fill="#02ed8e" fill-opacity=".25"/><circle cx="1128" cy="160" r="9" fill="#02ed8e"/>
+  <g font-family="Poppins" font-weight="700" font-size="25"><text x="980" y="110" fill="#02ed8e">HIGH</text><text x="980" y="430" fill="#ff5c50">LOW</text></g>
+ </svg>
+ <div class="brand"><svg width="60" height="60"><use href="#mark"/></svg><span><span class="hi">HI</span><span class="x">x</span><span class="lo">LO</span></span></div>
+ <h1>Bitcoin:<br>high or low?</h1>
+ <p>30-second rounds on the live BTC price</p><small>hixlo.fun</small>
+</div>
+
+<div class="a panel" id="round">
+ <svg style="position:absolute;inset:0" viewBox="0 0 1280 400" fill="none">
+  <rect x="72" y="176" width="568" height="14" rx="7" fill="#2f86ff"/>
+  <rect x="640" y="176" width="568" height="14" rx="7" fill="#7ee0ff" fill-opacity=".35"/>
+  <g stroke="#050c35" stroke-width="6"><circle cx="79" cy="183" r="16" fill="#2f86ff"/><circle cx="640" cy="183" r="16" fill="#fff"/><circle cx="1201" cy="183" r="16" fill="#7ee0ff"/></g>
+ </svg>
+ <div class="t" style="left:72px;top:58px">Place your trade</div><div class="s" style="left:72px;top:98px">15 seconds to pick a side</div>
+ <div class="t" style="left:680px;top:58px">Watch the price</div><div class="s" style="left:680px;top:98px">15 seconds of live movement</div>
+ <div class="t" style="left:72px;top:226px">Round opens</div><div class="s" style="left:72px;top:266px">Choose <b class="hi">HIGH</b> or <b class="lo">LOW</b></div>
+ <div class="t" style="left:440px;width:400px;text-align:center;top:226px">Start price locks</div><div class="s" style="left:440px;width:400px;text-align:center;top:266px">First price published<br>after trading closes</div>
+ <div class="t" style="right:72px;top:226px">Round settles</div><div class="s" style="right:72px;text-align:right;top:266px">End price is compared<br>with the start price</div>
+</div>
+
+<div class="a btn" id="btn-play"><svg><use href="#mark"/></svg>Play HIxLO</div>
+<div class="a btn" id="btn-discord"><svg viewBox="0 0 24 24"><path fill="#7ee0ff" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 2.9l-.6 1.3a18.3 18.3 0 0 0-5.5 0l-.6-1.3a19.7 19.7 0 0 0-4.9 1.5C.6 9 -.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2a13 13 0 0 1-1.9-.9l.4-.3a14.2 14.2 0 0 0 12.1 0l.4.3a12.3 12.3 0 0 1-1.9.9l1.3 2a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.5-13.7ZM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.800 10.500 8 10.500s2.200 1.100 2.200 2.400S9.200 15.300 8 15.300Zm8 0c-1.200 0-2.200-1.100-2.200-2.400s1-2.400 2.200-2.400 2.200 1.100 2.200 2.400-1 2.400-2.200 2.400Z"/></svg>Discord</div>
+<div class="a btn" id="btn-alerts"><svg><use href="#tg"/></svg>Trading Alerts</div>
+<div class="a btn" id="btn-community"><svg><use href="#tg"/></svg>Community</div>
+</body></html>
